@@ -1,0 +1,23 @@
+{
+  "name": "scraper",
+  "version": "1.0.0",
+  "description": "no robots file found",
+  "homepage": "https://github.com/elgebaly671/scraper#readme",
+  "bugs": {
+    "url": "https://github.com/elgebaly671/scraper/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elgebaly671/scraper.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}
